@@ -1,7 +1,7 @@
 # Personal reports
 
 **Alan Parik:**
-- Helped teammates to install GDAL.
+- Helped teammates with GDAL installation.
 - Wrote initial algorithm version that divides matrix of 0 and 1 into squares.
 - Wrote algorithm optimization that uses threshold value to produce more smoother square grid border (how close square can be to the ground mask).
 - Optimized existing algorithm that reads satellite photo and returns it as a matrix of numeric values.
