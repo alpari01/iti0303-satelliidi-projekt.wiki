@@ -11,9 +11,13 @@ Time spent: ~21h
 
 
 **Paula Pakina:**
-- .
+- Installed GDAL.
+- Tried to develop an algorithm that constructs squares in matrices, using the grid-based clustering approach.
+- Optimized the recursion algorithm to take rectangular input instead of squares.
+- Tested the recursion algorithm with different inputs.
+- Updated README.
 
-Time spent: ~h
+Time spent: ~20h
 
 
 **Ilja Lastovko:**
