@@ -1,14 +1,19 @@
 # Personal reports
 
-## Alan Parik:
--
+
+**Alan Parik:**
+- .
+
 Time spent: ~h
 
-## Paula Pakina:
--
+
+**Paula Pakina:**
+- .
+
 Time spent: ~h
 
-## Ilja Lastovko:
+
+**Ilja Lastovko:**
 - Installed GDAL.
 - Wrote an algorithm that constructs squares in matrices (if this size square cannot be built, then two times smaller square is built).
 - Tested the algorithm on more complex matrices, realized that it did not suit us.
