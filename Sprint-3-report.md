@@ -1,9 +1,13 @@
 # Personal reports
 
 **Alan Parik:**
-- .
+- Helped teammates to install GDAL.
+- Wrote initial algorithm version that divides matrix of 0 and 1 into squares.
+- Wrote algorithm optimization that uses threshold value to produce more smoother square grid border (how close square can be to the ground mask).
+- Optimized existing algorithm that reads satellite photo and returns it as a matrix of numeric values.
+- Merged Ilja's algorithm of generating square grid into satellite photo's reader algorithm which resulted in overall faster grid generation.
 
-Time spent: ~h
+Time spent: ~21h
 
 
 **Paula Pakina:**
