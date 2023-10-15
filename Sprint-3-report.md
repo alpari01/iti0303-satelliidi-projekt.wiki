@@ -1,5 +1,6 @@
 # Personal reports
 
+![Screenshot_2023-10-14_at_22 50 50](https://github.com/alpari01/iti0303-satelliidi-projekt/assets/92253748/b8e36290-ff0a-4adf-bc85-471e78c9536c)
 
 **Alan Parik:**
 - .
