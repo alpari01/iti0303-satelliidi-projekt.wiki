@@ -2,11 +2,11 @@
 
 ## Alan Parik:
 -
-### Time spent: ~h
+Time spent: ~h
 
 ## Paula Pakina:
 -
-### Time spent: ~h
+Time spent: ~h
 
 ## Ilja Lastovko:
 - Installed GDAL.
@@ -17,7 +17,7 @@
 - Tested the algorithm on large matrices 10000x10000, 20000x20000.
 - Added to the algorithm the saving of the coordinate indices of the upper left and lower right corners of each square in a separate list for further investigation.
 
-### Time spent: ~30h
+Time spent: ~30h
 
 # Next sprint plan:
 - Investigation of the obtained square indices.
