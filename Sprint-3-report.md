@@ -1,7 +1,5 @@
 # Personal reports
 
-![Screenshot_2023-10-14_at_22 50 50](https://github.com/alpari01/iti0303-satelliidi-projekt/assets/92253748/b8e36290-ff0a-4adf-bc85-471e78c9536c)
-
 **Alan Parik:**
 - .
 
@@ -24,6 +22,8 @@ Time spent: ~h
 - Added to the algorithm the saving of the coordinate indices of the upper left and lower right corners of each square in a separate list for further investigation.
 
 Time spent: ~30h
+
+![Screenshot_2023-10-14_at_22 50 50](https://github.com/alpari01/iti0303-satelliidi-projekt/assets/92253748/b8e36290-ff0a-4adf-bc85-471e78c9536c)
 
 # Next sprint plan
 - Investigation of the obtained square indices.
