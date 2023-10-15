@@ -24,6 +24,6 @@ Time spent: ~h
 
 Time spent: ~30h
 
-# Next sprint plan:
+# Next sprint plan
 - Investigation of the obtained square indices.
 - Application of machine learning algorithms depending on the requirements of the mentor.
