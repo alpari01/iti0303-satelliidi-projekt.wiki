@@ -18,6 +18,10 @@ Time spent: ~h
 
 Time spent: ~h
 
+**Together:**
+- Gained access to Taltech Ai-lab environment.
+- Uploaded tif files of satellite images to the TalTech AI-Lab environment, as well as to google drive for further work with them in google colab.
+- Uploaded csv files with measurements for each tif file to the TalTech AI-Lab environment, as well as to google drive for further work with them in google colab.
 
 # Next sprint plan
 - ...
