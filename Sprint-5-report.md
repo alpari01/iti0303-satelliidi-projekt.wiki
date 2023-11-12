@@ -1,9 +1,12 @@
 # Personal reports
 
 **Alan Parik:**
-- ...
+- Separated code of the CNN model and utils functions, put CNN into separate class and modified it so it can be run and controlled directly from ai-lab linux terminal.
+- Made initial ai-lab project setup (wrote bash .sh script and model exe file) so the CNN model can be trained and tested using computational power of ai-lab cluster.
+- Wrote additional methods for CNN model class to get easier control of entire model while training it by specifying execution parameters directly in exe file.
+- Added logging to all methods for better code execution overview.
 
-Time spent: ~h
+Time spent: ~20h
 
 
 **Paula Pakina:**
