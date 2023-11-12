@@ -10,9 +10,11 @@ Time spent: ~20h
 
 
 **Paula Pakina:**
-- ...
+- Added a function that determines the size of a tif file and thereby filters out broken files.
+- Added a function that plots accuracy and loss graphs.
+- Optimized the code
 
-Time spent: ~h
+Time spent: ~18h
 
 
 **Ilja Lastovko:**
