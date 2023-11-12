@@ -29,6 +29,6 @@ Time spent: ~20h
 - Tested the code in ai-lab on 900+ tif files.
 
 # Next sprint plan
-- Code optimization.
-- Bug fixes.
-- Increasing model accuracy.
+- Optimize .tif image reader method since it is using toooo much RAM currently.
+- Fix bug when model stops reading .tif images at some random point.
+- Test CNN models with different layers structure and see which model can produce better predicting accuracy.
