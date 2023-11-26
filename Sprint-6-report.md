@@ -16,9 +16,13 @@ Time spent: ~h
 
 
 **Ilja Lastovko:**
-- a
+- Wrote a function to find the confusion matrix, from which we can look at the true and predicted values and compare them.
+- Added a method for calculating such model values as recall, precision, f1-score and support.
+- Added tensorboard method to display accuracy and loss graphs.
+- Built Random Forest classification model and tested it on ~3000 images.
+- Changed the format for storing and using all data to pandas, due to some errors when using numpy array.
 
-Time spent: ~h
+Time spent: ~20h
 
 
 # Next sprint plan
