@@ -18,7 +18,7 @@ Time spent: ~h
 Time spent: ~h
 
 **Together:**
-- 
+- a
 
 # Next sprint plan
-- 
+- a
