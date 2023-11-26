@@ -10,9 +10,13 @@ Time spent: ~21h
 
 
 **Paula Pakina:**
-- a
+- Wrote a function to calculate mean, standard deviation and percentile 25/75.
+- Implemented a Logistic Regression model and tested it on ~3000 images.
+- Implemented k-Nearest Neighbors model and tested it on ~3000 images.
+- Fixed a bug when the code ignored pictures where Hs_class = 0.
+- Wrote a method that generates a dataset with an equal number of images in each class.
 
-Time spent: ~h
+Time spent: ~20h
 
 
 **Ilja Lastovko:**
