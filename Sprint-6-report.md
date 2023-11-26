@@ -22,4 +22,6 @@ Time spent: ~h
 
 
 # Next sprint plan
-- a
+- Analyze and compare results of multiple classification models (Logistic Regression, k-Nearest Neighbors, Random Forest, Gradient Boosting) and find out which model shows better accuracy.
+- Train same models on different datasets (32px, 128px, 256px, 512px).
+- Find out why all models cannot properly predict classes 2 and 4.
