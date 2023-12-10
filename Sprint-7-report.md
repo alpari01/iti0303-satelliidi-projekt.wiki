@@ -1,9 +1,12 @@
 # Personal reports
 
 **Alan Parik:**
-- ...
+- Added the model_fit_multiple method, which loads all databases with different squares at once into one large data set with 6k .tif files, 1000 in each class, 1200 of each square size (32px-512px).
+- Fixed a bug when all models did not predict values for classes 2 and 4.
+- Analyzed and compared the results of 4 different classification models (logistic regression, k-nearest neighbors, random forest, gradient boosting) on every type of dataset and found out that Random Forest showed the best accuracy.
+- Created documentation of proper usage of model builder, dataset builder and model fitter methods.
 
-Time spent: ~h
+Time spent: ~21h
 
 
 **Paula Pakina:**
