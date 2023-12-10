@@ -10,9 +10,11 @@ Time spent: ~21h
 
 
 **Paula Pakina:**
-- ...
+- Added functions for creating a matplotlib picture of a large .tif file.
+- Added logic in which the algorithm loops through all indexes and draws the predicted Hs class in the right place. 
+- A color is also added, where class 0 is green, …, class 5 is red, so that the height of the waves can be clearly seen in the final matplotlib picture.
 
-Time spent: ~h
+Time spent: ~19h
 
 
 **Ilja Lastovko:**
