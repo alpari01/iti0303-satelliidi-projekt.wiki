@@ -65,15 +65,15 @@ def get_indices(original_tif, data, model, max_square, min_square, filling=0.999
 ## Execution:
 
 ### a. Data Reading and Preprocessing
-- The script begins by reading a geotiff file (tif_file) containing satellite imagery data.
-- A landmask is extracted using the read_geotiff module, specifying a shapefile (shapefile) to define the geographical boundaries.
+- The script begins by reading a geotiff file (`tif_file`) containing satellite imagery data.
+- A landmask is extracted using the read_geotiff module, specifying a shapefile (`shapefile`) to define the geographical boundaries.
 ```
 tif = tifffile.imread(tif_file)
 landmask = read_geotiff.get_landmask_and_error(tif_file, shapefile)
 ```
 
 ### b. Model Training
-- The script trains a machine learning model (tif_model.TifModel) using a specified dataset folder (datasets_folder).
+- The script trains a machine learning model (`tif_model.TifModel`) using a specified dataset folder (`datasets_folder`).
 - The model is trained to predict Hs (wave height) class for different regions in the geotiff data.
 ```
 model_class = tif_model.TifModel()
