@@ -1,4 +1,4 @@
-## General
+## Algorithm
 The algorithm is a recursive function that analyzes a 2D data array to identify specific regions of interest based on a set of conditions. Here's a step-by-step explanation of how the algorithm works:
 
 ### a. `read_image` function:
@@ -62,7 +62,7 @@ def get_indices(original_tif, data, model, max_square, min_square, filling=0.999
                             row_start + prev_row_start, col_start + prev_col_start)
 ```
 
-## The main workflow of the script involves the following steps:
+## Execution:
 
 ### a. Data Reading and Preprocessing
 - The script begins by reading a geotiff file (tif_file) containing satellite imagery data.
