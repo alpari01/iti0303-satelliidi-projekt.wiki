@@ -13,9 +13,8 @@ Time spent: ~h
 
 
 **Ilja Lastovko:**
-- ...
+- Changed the readme file a little.
+- Wrote Documentation page on GitHub
+- Wrote Lanmask Indexing page on GitHub
 
-Time spent: ~h
-
-**Together:**
-- ...
+Time spent: ~5h
