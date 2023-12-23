@@ -1,3 +1,67 @@
+## General
+The algorithm is a recursive function that analyzes a 2D data array to identify specific regions of interest based on a set of conditions. Here's a step-by-step explanation of how the algorithm works:
+
+### a. `read_image` function:
+- Takes as input an original TIFF image (`original_tif`) and two tuples representing the top-left and bottom-right coordinates of a rectangular region (`top_left`, `bottom_right`).
+- Returns a cropped version of the original image using NumPy array slicing. The shape of the output array is determined by the provided coordinates, and only the first three channels (`0:3`) are retained.
+```
+def read_image(original_tif, top_left, bottom_right):
+    return original_tif[top_left[0]:bottom_right[0]+1, top_left[1]:bottom_right[1]+1, 0:3]
+```
+
+### b. `calculate_image_metrics` function:
+- Takes as input an image array (`image_array`).
+- Computes and returns four image metrics: mean value, standard deviation, 25th percentile, and 75th percentile.
+```
+def calculate_image_metrics(image_array):
+    mean_value = np.mean(image_array)
+    std_value = np.std(image_array)
+    percentile_25 = np.percentile(image_array, 25)
+    percentile_75 = np.percentile(image_array, 75)
+    return np.array([mean_value, std_value, percentile_25, percentile_75])
+```
+
+### c. `get_indices` function:
+- Takes several parameters including the original TIFF image (`original_tif`), a binary data matrix (`data`), a model for predictions (`model`), maximum and minimum square sizes (`max_square`, `min_square`), a filling factor (`filling`), and previous row and column start indices (`prev_row_start`, `prev_col_start`).
+- Iterates over the data matrix in squares of size `max_square`, starting from the specified indices.
+- Checks if the number of "1" values in the square exceeds a certain threshold (`max_square * max_square * filling`). If true, it assumes the square contains a region of interest.
+- If a region of interest is identified:
+  - Calls `read_image` to extract the corresponding image.
+  - Calculates image metrics using `calculate_image_metrics`.
+  - Constructs a DataFrame (`X`) with the calculated features.
+  - Uses the provided `model` to predict Hs class based on the features.
+  - Stores the indices and predicted Hs class in a global variable named `indices`.
+- If the number of "1" values is below the threshold, the function recursively calls itself on smaller squares (`int(max_square / 2)`) until the minimum square size is reached.
+```
+def get_indices(original_tif, data, model, max_square, min_square, filling=0.999, prev_row_start=0, prev_col_start=0):
+    height = len(data)
+    width = len(data[0])
+    if max_square < min_square:
+        return
+
+    for row_start in range(0, height - (height % max_square), max_square):
+        for col_start in range(0, width - (width % max_square), max_square):
+            sub_list = []
+            for i in range(row_start, row_start + max_square):
+                sub_list.append(data[i][col_start:col_start + max_square])
+
+            amount = sum(line.count(1) for line in sub_list)
+
+            if amount > (max_square * max_square * filling):
+                top_left = (row_start + prev_row_start, col_start + prev_col_start)
+                bottom_right = (row_start + prev_row_start + max_square - 1,
+                                col_start + prev_col_start + max_square - 1)
+
+                image = read_image(original_tif, top_left, bottom_right)
+                features = calculate_image_metrics(image).tolist()
+                X = pd.DataFrame([features], columns=["mean_value", "std_value", "percentile_25", "percentile_75"])
+                indices[top_left, bottom_right] = model.model.predict(X)
+
+            else:
+                get_indices(original_tif, sub_list, model, int(max_square / 2), min_square, filling,
+                            row_start + prev_row_start, col_start + prev_col_start)
+```
+
 ## The main workflow of the script involves the following steps:
 
 ### a. Data Reading and Preprocessing
