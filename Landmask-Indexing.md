@@ -1,7 +1,7 @@
-## Algorithm
+# Algorithm
 The algorithm is a recursive function that analyzes a 2D data array to identify specific regions of interest based on a set of conditions. Here's a step-by-step explanation of how the algorithm works:
 
-### a. `read_image` function:
+## a. `read_image` function:
 - Takes as input an original TIFF image (`original_tif`) and two tuples representing the top-left and bottom-right coordinates of a rectangular region (`top_left`, `bottom_right`).
 - Returns a cropped version of the original image using NumPy array slicing. The shape of the output array is determined by the provided coordinates, and only the first three channels (`0:3`) are retained.
 ```
@@ -9,7 +9,7 @@ def read_image(original_tif, top_left, bottom_right):
     return original_tif[top_left[0]:bottom_right[0]+1, top_left[1]:bottom_right[1]+1, 0:3]
 ```
 
-### b. `calculate_image_metrics` function:
+## b. `calculate_image_metrics` function:
 - Takes as input an image array (`image_array`).
 - Computes and returns four image metrics: mean value, standard deviation, 25th percentile, and 75th percentile.
 ```
@@ -21,7 +21,7 @@ def calculate_image_metrics(image_array):
     return np.array([mean_value, std_value, percentile_25, percentile_75])
 ```
 
-### c. `get_indices` function:
+## c. `get_indices` function:
 - Takes several parameters including the original TIFF image (`original_tif`), a binary data matrix (`data`), a model for predictions (`model`), maximum and minimum square sizes (`max_square`, `min_square`), a filling factor (`filling`), and previous row and column start indices (`prev_row_start`, `prev_col_start`).
 - Iterates over the data matrix in squares of size `max_square`, starting from the specified indices.
 - Checks if the number of "1" values in the square exceeds a certain threshold (`max_square * max_square * filling`). If true, it assumes the square contains a region of interest.
@@ -62,7 +62,7 @@ def get_indices(original_tif, data, model, max_square, min_square, filling=0.999
                             row_start + prev_row_start, col_start + prev_col_start)
 ```
 
-## Execution:
+# Execution:
 
 The provided code includes file paths to specific files and folders. If you intend to use this code with different data or in a different directory structure, you would need to update these paths accordingly.
 ```
@@ -71,7 +71,7 @@ shapefile = r'your/new/path/your_shapefile.shp'
 datasets_folder = r'your/new/path/your_datasets_folder'
 ```
 
-### a. Data Reading and Preprocessing
+## a. Data Reading and Preprocessing
 - The script begins by reading a geotiff file (`tif_file`) containing satellite imagery data.
 - A landmask is extracted using the read_geotiff module, specifying a shapefile (`shapefile`) to define the geographical boundaries.
 ```
@@ -79,7 +79,7 @@ tif = tifffile.imread(tif_file)
 landmask = read_geotiff.get_landmask_and_error(tif_file, shapefile)
 ```
 
-### b. Model Training
+## b. Model Training
 - The script trains a machine learning model (`tif_model.TifModel`) using a specified dataset folder (`datasets_folder`).
 - The model is trained to predict Hs (wave height) class for different regions in the geotiff data.
 ```
@@ -89,7 +89,7 @@ model_class.model_build_rf()
 model_class.model_fit(512, datasets_folder)
 ```
 
-### c. Classification and Visualization
+## c. Classification and Visualization
 - The script applies the trained model to classify regions within the geotiff data based on specific criteria.
 - The identified regions and their corresponding indices are stored in the indices dictionary.
 - The script then visualizes the classified regions on a heatmap, with different colors representing different land cover classes.
