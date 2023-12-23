@@ -1,7 +1,7 @@
 # Algorithm
 The algorithm is a recursive function that analyzes a 2D data array to identify specific regions of interest based on a set of conditions. Here's a step-by-step explanation of how the algorithm works:
 
-## a. `read_image` function:
+## `read_image` function:
 - Takes as input an original TIFF image (`original_tif`) and two tuples representing the top-left and bottom-right coordinates of a rectangular region (`top_left`, `bottom_right`).
 - Returns a cropped version of the original image using NumPy array slicing. The shape of the output array is determined by the provided coordinates, and only the first three channels (`0:3`) are retained.
 ```
@@ -9,7 +9,7 @@ def read_image(original_tif, top_left, bottom_right):
     return original_tif[top_left[0]:bottom_right[0]+1, top_left[1]:bottom_right[1]+1, 0:3]
 ```
 
-## b. `calculate_image_metrics` function:
+## `calculate_image_metrics` function:
 - Takes as input an image array (`image_array`).
 - Computes and returns four image metrics: mean value, standard deviation, 25th percentile, and 75th percentile.
 ```
@@ -21,7 +21,7 @@ def calculate_image_metrics(image_array):
     return np.array([mean_value, std_value, percentile_25, percentile_75])
 ```
 
-## c. `get_indices` function:
+## `get_indices` function:
 - Takes several parameters including the original TIFF image (`original_tif`), a binary data matrix (`data`), a model for predictions (`model`), maximum and minimum square sizes (`max_square`, `min_square`), a filling factor (`filling`), and previous row and column start indices (`prev_row_start`, `prev_col_start`).
 - Iterates over the data matrix in squares of size `max_square`, starting from the specified indices.
 - Checks if the number of "1" values in the square exceeds a certain threshold (`max_square * max_square * filling`). If true, it assumes the square contains a region of interest.
