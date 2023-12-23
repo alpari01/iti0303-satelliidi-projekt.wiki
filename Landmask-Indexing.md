@@ -64,6 +64,13 @@ def get_indices(original_tif, data, model, max_square, min_square, filling=0.999
 
 ## Execution:
 
+The provided code includes file paths to specific files and folders. If you intend to use this code with different data or in a different directory structure, you would need to update these paths accordingly.
+```
+tif_file = r'your/new/path/your_tiff_file.tif'
+shapefile = r'your/new/path/your_shapefile.shp'
+datasets_folder = r'your/new/path/your_datasets_folder'
+```
+
 ### a. Data Reading and Preprocessing
 - The script begins by reading a geotiff file (`tif_file`) containing satellite imagery data.
 - A landmask is extracted using the read_geotiff module, specifying a shapefile (`shapefile`) to define the geographical boundaries.
