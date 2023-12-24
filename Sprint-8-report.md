@@ -4,6 +4,7 @@
 - Created documentation of proper usage of model builder, dataset builder and model fitter methods (including initial setup required to launch our application locally).
 - Created documentation on how to launch our model on ai-lab.
 - Wrote my part of project final report.
+
 Time spent: ~4h
 
 
