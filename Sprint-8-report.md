@@ -9,9 +9,9 @@ Time spent: ~4h
 
 
 **Paula Pakina:**
-- ...
+- Wrote the part of the project final report.
 
-Time spent: ~h
+Time spent: ~1h
 
 
 **Ilja Lastovko:**
